@@ -32,6 +32,10 @@ function externalUrl(value: string) {
   }
 }
 
+function publicAsset(path: string) {
+  return `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+}
+
 function PortfolioPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -119,7 +123,7 @@ function PortfolioPage() {
           </div>
           <div className="hero__visual">
             <div className="portrait-frame">
-              <img src={personal.avatar} alt={`Portrait of ${personal.name}`} />
+              <img src={publicAsset(personal.avatar)} alt={`Portrait of ${personal.name}`} />
             </div>
             <div className="portrait-caption">
               <span className="portrait-caption__label">Based in</span>
@@ -225,7 +229,7 @@ function PortfolioPage() {
                   {group.jobs[0].logo ? (
                     <img
                       className="experience-company__logo"
-                      src={group.jobs[0].logo}
+                      src={publicAsset(group.jobs[0].logo)}
                       alt={`${group.company} logo`}
                       loading="lazy"
                       decoding="async"
@@ -306,7 +310,7 @@ function PortfolioPage() {
               <div className="education-list">
                 {education.map((item) => (
                   <article className="education-item" key={item.id}>
-                    <img className="education-item__logo" src={item.logo} alt="" />
+                    <img className="education-item__logo" src={publicAsset(item.logo)} alt="" />
                     <div className="education-item__content">
                       <span className="education-item__period">{item.period}</span>
                       <h4>{item.degree}</h4>
@@ -324,7 +328,7 @@ function PortfolioPage() {
                   const url = externalUrl(certification.url);
                   return (
                     <li key={certification.id}>
-                      <img className="credential-list__logo" src={certification.logo} alt="" />
+                      <img className="credential-list__logo" src={publicAsset(certification.logo)} alt="" />
                       <div>
                         <strong>{certification.name}</strong>
                         <span>{certification.issuer}</span>
