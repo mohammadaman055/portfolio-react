@@ -1,0 +1,381 @@
+{
+  "personal": {
+    "name": "Mohammad Aman",
+    "title": "Senior AI Engineer @ Synopsys",
+    "credentials": "3× Oracle Certified · AWS Certified · Azure Certified",
+    "headline": "Engineering intelligent systems for real-world work.",
+    "email": "mohammadaman055@gmail.com",
+    "location": "Pune District, Maharashtra, India",
+    "avatar": "/portrait.png",
+    "social": {
+      "github": "https://github.com/mohammadaman055",
+      "linkedin": "https://www.linkedin.com/in/mohammadaman055",
+      "twitter": "",
+      "email": "mailto:mohammadaman055@gmail.com"
+    }
+  },
+  "about": {
+    "description": [
+      "Generative AI Engineer with hands-on experience building LLM-powered applications using Retrieval-Augmented Generation (RAG), vector databases, and AI agents. I bring a strong foundation in Python, backend APIs, and cloud deployment, with experience delivering production-ready GenAI tools in enterprise environments.",
+      "I have contributed to AI-powered solutions for organizations across financial services, credit services, human resources, and pharmaceuticals. I build client-facing solutions using OpenAI LLMs, LangChain, and MCP, partnering with stakeholders and engineering teams to turn complex workflows into reliable products."
+    ],
+    "highlights": [
+      "LLM applications, RAG, and vector search",
+      "MCP-based conversational AI and agents",
+      "Python APIs and enterprise automation",
+      "Cloud deployment with AWS and CI/CD"
+    ],
+    "stats": [
+      {
+        "label": "Less manual effort",
+        "value": "70%"
+      },
+      {
+        "label": "Application uptime",
+        "value": "99.9%"
+      },
+      {
+        "label": "Less release-note editing",
+        "value": "95%"
+      },
+      {
+        "label": "Faster operational turnaround",
+        "value": "50%"
+      },
+      {
+        "label": "Oracle certifications",
+        "value": "3×"
+      },
+      {
+        "label": "B.Tech. CGPA",
+        "value": "8.77/10"
+      }
+    ]
+  },
+  "skills": [
+    { "name": "Python", "category": "Languages" },
+    { "name": "Java", "category": "Languages" },
+    { "name": "C++", "category": "Languages" },
+    { "name": "LLMs", "category": "Generative AI & ML" },
+    { "name": "Retrieval-Augmented Generation (RAG)", "category": "Generative AI & ML" },
+    { "name": "MCP (Model Context Protocol)", "category": "Generative AI & ML" },
+    { "name": "LangChain", "category": "Generative AI & ML" },
+    { "name": "LangGraph", "category": "Generative AI & ML" },
+    { "name": "Hugging Face", "category": "Generative AI & ML" },
+    { "name": "AI Agents", "category": "Generative AI & ML" },
+    { "name": "MySQL", "category": "Databases" },
+    { "name": "SQL Server", "category": "Databases" },
+    { "name": "NoSQL", "category": "Databases" },
+    { "name": "Neo4j", "category": "Databases" },
+    { "name": "Vector databases", "category": "Databases" },
+    { "name": "Knowledge graphs", "category": "Databases" },
+    { "name": "FastAPI", "category": "Backend & Frontend" },
+    { "name": "Flask", "category": "Backend & Frontend" },
+    { "name": "RESTful APIs", "category": "Backend & Frontend" },
+    { "name": "React.js", "category": "Backend & Frontend" },
+    { "name": "AWS", "category": "Cloud & DevOps" },
+    { "name": "Docker", "category": "Cloud & DevOps" },
+    { "name": "Jenkins", "category": "Cloud & DevOps" },
+    { "name": "CI/CD", "category": "Cloud & DevOps" },
+    { "name": "Data Structures & Algorithms", "category": "Core CS & Engineering" },
+    { "name": "Object-Oriented Programming", "category": "Core CS & Engineering" },
+    { "name": "Microservices", "category": "Core CS & Engineering" },
+    { "name": "SDLC", "category": "Core CS & Engineering" },
+    { "name": "Oracle Cloud", "category": "Cloud & DevOps" },
+    { "name": "Azure", "category": "Cloud & DevOps" },
+    { "name": "Redis", "category": "Cloud & DevOps" },
+    { "name": "Kafka", "category": "Cloud & DevOps" },
+    { "name": "Computational Fluid Dynamics (CFD)", "category": "Engineering" }
+  ],
+  "projects": [
+    {
+      "id": "mcp-conversational-ai",
+      "title": "Client MCP-based Conversational AI Chatbot",
+      "description": "A client-facing conversational AI platform for a credit services company, enabling customers to complete end-to-end workflows through natural language.",
+      "longDescription": "Designed for real-time sentiment-aware interactions and compliant customer workflows.",
+      "impact": {
+        "value": "Sentiment-aware",
+        "label": "adaptive customer workflows"
+      },
+      "highlights": [
+        "Implemented real-time sentiment and behavioral detection to adapt responses and trigger escalation logic.",
+        "Built modular services for intent detection, task orchestration, conversation state, and context-aware responses.",
+        "Delivered the platform for client environments with compliance requirements."
+      ],
+      "image": "",
+      "tags": ["Python", "LLMs", "MCP", "Sentiment Analysis", "Vector Database"],
+      "year": 2025,
+      "period": "December 2025",
+      "featured": true,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "agentic-code-converter",
+      "title": "Agentic Code Converter",
+      "description": "An agentic pipeline that converts code between languages, automating migration steps and generating unit tests.",
+      "longDescription": "Pilot repositories achieved 90%+ parity on target runtimes.",
+      "impact": {
+        "value": "90%+",
+        "label": "runtime parity in pilot repositories"
+      },
+      "highlights": [
+        "Orchestrated planning, refactoring, and validation agents with LangGraph and vector-based context retrieval.",
+        "Reduced manual rewrite effort by 70%+.",
+        "Exposed secure FastAPI endpoints and a React review and diff interface, cutting review cycles by 40%."
+      ],
+      "image": "",
+      "tags": ["Python", "FastAPI", "OpenAI", "LangGraph", "Vector Database"],
+      "year": 2025,
+      "period": "April 2025",
+      "featured": true,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "genai-release-notes",
+      "title": "GenAI Release Notes Automation",
+      "description": "An automation service that reads Jira tickets and creates brand-aligned release notes grouped by product and version.",
+      "longDescription": "Retrieval-augmented generation grounds each summary in issue data for improved coverage and consistency.",
+      "impact": {
+        "value": "95%",
+        "label": "less manual editing"
+      },
+      "highlights": [
+        "Generated templated release notes from Jira tickets using retrieval-augmented generation.",
+        "Reduced manual editing by 95%.",
+        "Delivered on-demand notes through an API and web trigger, cutting release preparation time by about 50%."
+      ],
+      "image": "",
+      "tags": ["Python", "OpenAI", "LangChain", "Vector Database", "FastAPI"],
+      "year": 2025,
+      "period": "February 2025",
+      "featured": true,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "ecommerce",
+      "title": "Multi-Vendor E-commerce Platform",
+      "description": "A scalable commerce platform designed for multiple vendors, with secure authentication and an API gateway.",
+      "longDescription": "Built with Spring Boot and MongoDB to support asynchronous operations and reduce API latency by 25%.",
+      "impact": {
+        "value": "25%",
+        "label": "lower API latency"
+      },
+      "highlights": [
+        "Implemented secure JWT authentication and an API gateway.",
+        "Designed asynchronous operations for multi-vendor workflows."
+      ],
+      "image": "",
+      "tags": ["Java", "Spring Boot", "React", "MongoDB", "Docker"],
+      "year": 2024,
+      "period": "September 2024",
+      "featured": false,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "intrusion-detection",
+      "title": "Network Intrusion Detection System",
+      "description": "A machine-learning system for detecting network intrusions and alerting users to anomalies.",
+      "longDescription": "Used recursive feature elimination and email alerts to identify suspicious network activity.",
+      "impact": {
+        "value": "Recursive feature elimination",
+        "label": "feature selection method"
+      },
+      "highlights": [
+        "Built real-time intrusion detection with supervised machine learning.",
+        "Integrated email alerts for detected anomalies."
+      ],
+      "image": "",
+      "tags": ["Python", "Machine Learning", "Flask", "SQLite"],
+      "year": 2024,
+      "period": "February 2024",
+      "featured": false,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "printstop",
+      "title": "PrintStop Web Application",
+      "description": "A campus printing application that helps students submit print jobs without waiting in line.",
+      "longDescription": "Built with Flask and MongoDB; the workflow reduced printing wait times by 70%.",
+      "impact": {
+        "value": "70%",
+        "label": "less student wait time"
+      },
+      "highlights": [
+        "Developed a web-based campus printing workflow.",
+        "Reduced student waiting time by 70%."
+      ],
+      "image": "",
+      "tags": ["Python", "Flask", "MongoDB"],
+      "year": 2024,
+      "period": "January 2024",
+      "featured": false,
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "banking-api",
+      "title": "Banking REST API",
+      "description": "A secure REST API for account creation, transactions, and balance inquiries.",
+      "longDescription": "Optimized MySQL queries to improve database response times by 40% and documented the API with Swagger.",
+      "impact": {
+        "value": "40%",
+        "label": "faster database responses"
+      },
+      "highlights": [
+        "Implemented account management and transaction endpoints.",
+        "Improved database response times by 40%."
+      ],
+      "image": "",
+      "tags": ["Go", "MySQL", "REST API"],
+      "year": 2023,
+      "period": "July 2023",
+      "featured": false,
+      "githubUrl": "",
+      "liveUrl": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "synopsys",
+      "company": "Synopsys Inc.",
+      "role": "R&D Engineering, Senior Engineer",
+      "period": "July 2026 – Present",
+      "location": "Pune District, Maharashtra, India",
+      "description": [],
+      "technologies": [],
+      "logo": "/company-logos/synopsys.webp",
+      "type": "full-time"
+    },
+    {
+      "id": "ey",
+      "company": "EY",
+      "role": "Analyst — Generative AI Engineer",
+      "period": "April 2026 – July 2026",
+      "location": "Bengaluru, Karnataka, India",
+      "description": [],
+      "technologies": [],
+      "logo": "/company-logos/ey.png",
+      "type": "full-time"
+    },
+    {
+      "id": "ust-generative-ai",
+      "company": "UST",
+      "role": "Software Engineer II — Generative AI",
+      "period": "October 2025 – April 2026",
+      "location": "Bengaluru, Karnataka, India",
+      "description": [
+        "Design, develop, and deploy client-facing GenAI solutions using OpenAI LLMs, LangChain, and vector databases, reducing manual effort by 70%.",
+        "Build AI-driven content generation systems with retrieval-based grounding and prompt engineering to meet brand, business, and compliance requirements.",
+        "Developed Jira and release-workflow automation bots, improving communication efficiency and reducing operational turnaround time by 50%.",
+        "Implemented MCP-based conversational AI with real-time sentiment analysis, adaptive responses, and natural-language customer workflows.",
+        "Work with client stakeholders, product owners, legal teams, and engineers to integrate GenAI into enterprise platforms.",
+        "Partner with infrastructure teams to deploy and scale secure, reliable services on AWS using Docker and CI/CD."
+      ],
+      "technologies": ["Python", "OpenAI", "LangChain", "RAG", "Vector Databases", "MCP", "AI Agents", "AWS", "Docker", "CI/CD"],
+      "logo": "/company-logos/ust.jpg",
+      "type": "full-time"
+    },
+    {
+      "id": "ust-developer-i",
+      "company": "UST",
+      "role": "Developer I — Software Engineering",
+      "period": "July 2024 – October 2025",
+      "location": "Trivandrum, Kerala, India",
+      "description": [],
+      "technologies": [],
+      "logo": "/company-logos/ust.jpg",
+      "type": "full-time"
+    },
+    {
+      "id": "ust-trainee",
+      "company": "UST",
+      "role": "Software Engineer Trainee",
+      "period": "February 2024 – July 2024",
+      "location": "India",
+      "description": [],
+      "technologies": [],
+      "logo": "/company-logos/ust.jpg",
+      "type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "id": "presidency",
+      "institution": "Presidency University, Bengaluru",
+      "logo": "/education-logos/presidency-university.jpg",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science and Technology · Big Data specialization",
+      "period": "2020 – 2024",
+      "location": "Bengaluru, India",
+      "description": "Graduated with a CGPA of 8.77/10."
+    }
+  ],
+  "certifications": [
+    {
+      "id": "oracle-generative-ai",
+      "name": "Oracle Generative AI Professional",
+      "issuer": "Oracle",
+      "logo": "/certification-logos/oracle.svg",
+      "date": "",
+      "credentialId": "",
+      "url": "",
+      "icon": "oracle"
+    },
+    {
+      "id": "azure-ai",
+      "name": "Microsoft Certified: Azure AI Engineer Associate",
+      "issuer": "Microsoft",
+      "logo": "/certification-logos/microsoft.svg",
+      "date": "",
+      "credentialId": "",
+      "url": "https://learn.microsoft.com/en-us/users/mohammadaman-8187/credentials/dd89f3b5eb3126b1",
+      "icon": "azure"
+    },
+    {
+      "id": "aws-cloud",
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "logo": "/certification-logos/aws.svg",
+      "date": "",
+      "credentialId": "",
+      "url": "https://www.credly.com/badges/1043f168-e2ce-4908-8d35-f10173f9ce5f",
+      "icon": "aws"
+    },
+    {
+      "id": "oracle-vector-search",
+      "name": "Oracle AI Vector Search Certified Professional",
+      "issuer": "Oracle",
+      "logo": "/certification-logos/oracle.svg",
+      "date": "",
+      "credentialId": "",
+      "url": "",
+      "icon": "oracle"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Email Alert-Enabled Network Intrusion Detection Systems: A Supervised Machine Learning Approach with Recursive Feature Elimination",
+      "year": "2024",
+      "type": "Research paper",
+      "link": ""
+    }
+  ],
+  "awards": [
+    {
+      "name": "UStar Award",
+      "issuer": "UST Global",
+      "description": "Recognized for delivering high-quality, client-facing software solutions under tight deadlines."
+    },
+    {
+      "name": "Innovation Champion Award",
+      "issuer": "Client",
+      "description": "Honored by a client for outstanding contributions to Generative AI solutions, innovation, and impact."
+    }
+  ],
+  "languages": ["English", "Hindi", "Kannada"]
+}
